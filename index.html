@@ -122,7 +122,7 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--tx2);fon
 
 @media(max-width:900px){.c{padding:0 22px}.lk{display:none}.hero,.two,.two2,.ct,.tq,.row,.aw{grid-template-columns:1fr;gap:24px}[data-theme=nok] .hero{grid-template-columns:1fr;grid-template-areas:"phone" "card" "sts" "chip"}.m{grid-template-columns:1fr 1fr}.nm{font-size:64px}.des{display:none!important}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important}.ball{transform:translate(400px,172px)}.rv{display:none}}
-  /* Sticky main navbar (matches original site UX) */
+/* Sticky main navbar (matches original site UX) */
 header.c{
   position:sticky;
   top:0;
@@ -160,8 +160,53 @@ header.c nav{
 @media(max-width:900px){
   header.c nav{padding:0 22px}
 }
+
+/* Professional experience uses each theme's existing palette. */
+#work .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+#work .filter,#work .card-foot button,.modal .close{font:600 14px/1.4 var(--fb);color:var(--tx);background:transparent;border:1px solid var(--line);border-radius:var(--br);padding:8px 15px;cursor:pointer}
+#work .filter.active,#work .card-foot button:hover{color:var(--on);background:var(--ac);border-color:var(--ac)}
+#work .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+#work .project-card{display:flex;flex-direction:column;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+#work .project-card[hidden]{display:none!important}
+#work .visual{background:color-mix(in srgb,var(--bg) 89%,var(--ac));height:260px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line)}
+#work .visual small,#work .visual-caption{font:500 13px/1.4 var(--fb);color:var(--tx2)}
+#work .diagram{display:flex;align-items:center;gap:5px}
+#work .node{background:var(--bg);border:1px solid var(--line);border-radius:5px;flex:1;min-width:0;text-align:center;overflow-wrap:anywhere;padding:12px 5px;font:700 13px/1.4 var(--fb)}
+#work .node.final{color:var(--on);background:var(--ac);border-color:var(--ac)}
+#work .connector{height:1px;width:11px;min-width:5px;background:var(--tx2);position:relative}
+#work .connector:after{content:"";width:5px;height:5px;position:absolute;right:0;top:-2px;border-top:1px solid var(--tx2);border-right:1px solid var(--tx2);transform:rotate(45deg)}
+#work .bar-line{display:grid;grid-template-columns:56px minmax(0,1fr) 40px;align-items:center;gap:9px;font-size:14px;margin:7px 0}
+#work .bar-track{height:12px;background:color-mix(in srgb,var(--bg) 70%,var(--tx2));overflow:hidden;border-radius:2px}
+#work .bar-fill{height:100%;background:color-mix(in srgb,var(--ac) 50%,var(--bg))}
+#work .bar-fill.after{background:var(--ac)}
+#work .chart-big{color:var(--ac);font:700 29px/1.4 var(--fb)}
+#work .chart-big span{font:500 13px var(--fb);color:var(--tx2)}
+#work .mini-board{background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:11px}
+#work .mini-head{font-weight:700;font-size:16px;margin:0 0 4px}
+#work .mini-row{display:flex;align-items:center;gap:8px;padding:5px 0;font-size:14px;line-height:1.35;border-top:1px solid var(--line)}
+#work .mini-box,#work .stat-pill{color:var(--ac);font-weight:700}
+#work .stat-pill{margin-left:auto}
+#work .cardbody{padding:22px;flex:1;display:flex;flex-direction:column}
+#work .meta,.modal .meta{font:600 12px/1.4 var(--fb);color:var(--ac);margin-bottom:10px}
+#work .cardbody h3{font:700 24px/1.28 var(--fb);margin-bottom:10px;color:var(--tx)}
+#work .cardbody p{font-size:16px;color:var(--tx2);margin-bottom:18px;line-height:1.6}
+#work .card-foot{margin-top:auto;padding-top:15px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#work .card-foot b{font-size:14px;color:var(--ac)}
+#work .k{cursor:pointer;text-decoration:none}
+#work .k:focus-visible,#work button:focus-visible,.portfolio-back:focus-visible,.modal button:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+#work .k .go{pointer-events:none}
+.modal{position:fixed;inset:0;margin:auto;width:min(690px,calc(100% - 32px));max-height:88vh;overflow:auto;padding:30px;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:12px;box-shadow:0 20px 75px #0006}
+.modal::backdrop{background:#000a}
+.modal header{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;position:static;background:none;padding:0;border:0}
+.modal h2{font:700 29px/1.2 var(--fb);color:var(--tx);margin:0}.modal .close{font-size:23px;flex-shrink:0}
+.modal .outcome{padding:17px 0;margin:10px 0;border-bottom:1px solid var(--line);font:700 21px/1.4 var(--fb);color:var(--ac)}
+.modal h3{font:700 18px var(--fb);margin:18px 0 6px}.modal p{font:400 16px/1.65 var(--fb);color:var(--tx2)}
+.modal .fine{font-size:13px;margin-top:20px;padding-top:14px;border-top:1px solid var(--line)}.no-scroll{overflow:hidden}
+.portfolio-back{color:var(--ac);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:900px){#work .project-grid{grid-template-columns:1fr}#work .visual{height:auto;min-height:220px}footer.c{flex-wrap:wrap;gap:12px}}
+@media(max-width:480px){#work .visual{padding:13px}#work .node{font-size:11px}#work .cardbody{padding:18px}.modal{padding:20px}}
 </style>
-  <script type="text/javascript">
+<script type="text/javascript">
     (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
         t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
@@ -173,7 +218,7 @@ header.c nav{
 <div class="band"></div>
 <header class="c"><nav>
 <a href="#top" class="lg">Shivam Gupta</a>
-<div class="lk"><a href="#about">About</a><a href="#journey">Journey</a><a href="#impact">Impact</a><a href="#work">Work</a><a href="#contact">Contact</a></div>
+<div class="lk"><a href="/">Back to Portfolio</a><a href="#about">About</a><a href="#journey">Journey</a><a href="#impact">Impact</a><a href="#work">Work</a><a href="#contact">Contact</a></div>
 <a href="https://www.linkedin.com/in/guptashivam2552/" target="_blank" rel="noopener" class="b s">Let's Connect</a>
 </nav></header>
 <div class="th-wrap"><nav id="th" aria-label="Choose a theme"></nav></div>
@@ -194,6 +239,7 @@ header.c nav{
 <g transform="translate(380,118)"><rect x="40" width="30" height="60" fill="rgba(255,255,255,.07)" stroke="#E8F5EA" stroke-width="3"/><circle cx="55" cy="105" r="55" fill="rgba(255,255,255,.07)" stroke="#E8F5EA" stroke-width="3"/><rect y="105" width="110" height="60" fill="#FFD100" clip-path="url(#c3)"/><circle class="bb2" cx="40" cy="140" r="5" fill="#FFF6C2" style="animation-delay:.6s"/><circle class="bb2" cx="72" cy="144" r="4" fill="#FFF6C2" style="animation-delay:1.4s"/></g></svg></div>
 <div class="sc sfc"><svg id="fs" aria-hidden="true" viewBox="0 0 510 330" style="border:1px solid #1E3E75"></svg></div>
 <div class="sc snk"><svg id="ns" aria-hidden="true" viewBox="0 0 420 560"></svg></div>
+
 <div class="sts"><div class="st"><b>8+</b><span>Years in tech</span></div><div class="st"><b>30M</b><span>Users reached</span></div><div class="st"><b>95%</b><span>GenAI accuracy</span></div></div>
 <div class="chip">PM &amp; Builder · Dubai · India</div>
 </div>
@@ -220,22 +266,25 @@ header.c nav{
 <div class="it"><b>20M</b><p>Annual emails on the scaled MarTech platform</p><i>Almosafer · 2025</i></div>
 <div class="it"><b>70%</b><p>Faster campaign deployment post email infrastructure migration</p><i>Almosafer · 2025</i></div>
 <div class="it"><b>$8M</b><p>Annual influenced revenue on the IOps platform</p><i>Deloitte IOps · 2024</i></div>
-<div class="it"><b>3.5M</b><p>Projected incremental sessions from SEO facet pages</p><i>Almosafer · Aug 2026</i></div>
+<div class="it"><b>3.5M</b><p>Projected incremental sessions from SEO facet pages</p><i>Almosafer · 2026</i></div>
 <div class="it"><b>85%</b><p>Roadmap execution across multiple enterprise releases</p><i>Deloitte IOps · 2024</i></div>
 </div></div></section>
 
 <section class="s" id="work"><div class="c"><div class="ey">04 — Work</div><h2>Experience &amp; <span>Case Studies.</span></h2>
 <div class="lb">Industry Experience</div>
-<div class="two2">
-<div class="ex"><span class="bd">Current Role · Almosafer</span><h3>MarTech Platform — Homepage, SEO &amp; Email Engine</h3><p>Owning growth surfaces for a 30M+ user OTA. Built a modular CMS Page Builder for rapid landing page creation, launched high-intent SEO facet pages, and scaled the email platform from scratch to 20M annual sends — with dynamic personalization on the roadmap.</p><div class="tg"><span>MarTech</span><span>CMS</span><span>SEO</span><span>Email Platform</span><span>Growth</span></div><div class="m"><div><b>12M</b>Annual users through homepage</div><div><b>40%</b>GBV growth contribution</div><div><b>20M</b>Annual emails scaled</div><div><b>70%</b>Faster campaign deployment</div></div></div>
-<div class="ex"><span class="bd">Past Role · Deloitte</span><h3>IOps — Smart Factory AI Platform</h3><p>B2B SaaS for enterprise manufacturing intelligence. As Product Manager, I owned the full roadmap across 8 modules including Predictive Maintenance, Digital Twin, and the GenCI AI Assistant. Shipped a knowledge-graph LLM and drove 70% sales demo conversion.</p><div class="tg"><span>GenAI</span><span>B2B SaaS</span><span>Smart Factory</span><span>Roadmap</span><span>Enterprise</span></div><div class="m"><div><b>95%</b>GenAI chatbot accuracy</div><div><b>$8M</b>Annual influenced revenue</div><div><b>70%</b>Sales demo conversion</div><div><b>85%</b>Roadmap execution rate</div></div></div>
+<div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All work</button><button class="filter" data-filter="ai" aria-pressed="false">AI</button><button class="filter" data-filter="consumer" aria-pressed="false">Consumer</button><button class="filter" data-filter="platform" aria-pressed="false">Platform</button></div>
+<div class="project-grid">
+<article class="project-card" data-category="ai platform"><div class="visual"><small>Conceptual architecture</small><div class="diagram"><div class="node">User<br>question</div><span class="connector"></span><div class="node">Knowledge<br>graph</div><span class="connector"></span><div class="node">LLM +<br>context</div><span class="connector"></span><div class="node final">Grounded<br>answer</div></div><div class="visual-caption">Illustrative system flow, not a production screenshot</div></div><div class="cardbody"><div class="meta">Deloitte · AI product</div><h3>Making factory intelligence conversational</h3><p>Shipped a knowledge-graph contextual GenAI assistant for enterprise manufacturing, turning complex operational data into usable insights.</p><div class="card-foot"><b>95% chatbot accuracy</b><button data-case="ai">Read details</button></div></div></article>
+<article class="project-card" data-category="consumer"><div class="visual b"><small>Homepage engagement</small><div class="bar-visual"><div class="bar-line"><span>Before</span><div class="bar-track"><div class="bar-fill" style="width:65%"></div></div><b>65%</b></div><div class="bar-line"><span>After</span><div class="bar-track"><div class="bar-fill after" style="width:85%"></div></div><b>85%</b></div><div class="chart-big">+20pp <span>engagement improvement</span></div></div><div class="visual-caption">Before-and-after engagement metric</div></div><div class="cardbody"><div class="meta">Almosafer · Consumer product</div><h3>Turning the homepage into a better starting point</h3><p>Owned the homepage experience, improving discovery of product offerings while balancing commercial and cross-functional priorities.</p><div class="card-foot"><b>~12M homepage users</b><button data-case="home">Read details</button></div></div></article>
+<article class="project-card" data-category="platform"><div class="visual c"><small>External data onboarding</small><div class="diagram"><div class="node">External<br>systems</div><span class="connector"></span><div class="node final">Connect<br>API framework</div><span class="connector"></span><div class="node">IOps<br>platform</div></div><div class="visual-caption">Simplified conceptual integration flow</div></div><div class="cardbody"><div class="meta">Deloitte · Platform product</div><h3>Making third-party integrations repeatable</h3><p>Built a one-stop approach to external data onboarding for the Intelligent Operations platform, reducing integration effort at enterprise scale.</p><div class="card-foot"><b>80% reduction in onboarding</b><button data-case="connect">Read details</button></div></div></article>
+<article class="project-card" data-category="platform consumer"><div class="visual d"><small>Communication platform · Conceptual view</small><div class="mini-board"><div class="mini-head">Email engine</div><div class="mini-row"><span class="mini-box">✓</span><span>Template migration</span><span class="stat-pill">60+</span></div><div class="mini-row"><span class="mini-box">✓</span><span>Invoice email with attachment</span></div><div class="mini-row"><span class="mini-box">✓</span><span>Annual send scale</span><span class="stat-pill">~20M</span></div></div><div class="visual-caption">Illustrative capabilities, not production UI</div></div><div class="cardbody"><div class="meta">Almosafer · MarTech platform</div><h3>Scaling the infrastructure behind customer communication</h3><p>Modernised email capabilities across travel services, migrated templates and enabled richer transactional communication.</p><div class="card-foot"><b>~20M annual emails</b><button data-case="email">Read details</button></div></div></article>
 </div>
-<div class="lb">Case Studies</div>
+<div class="lb">Independent Case Studies</div>
 <div class="g4">
-<div class="k"><i>01</i><em>Product Teardown · Top 5</em><h4>Mudrex — Crypto Investing Teardown</h4><p>Deep teardown of UX, monetization, and growth loops. Ranked Top 5 in The Product Folks September '22 cohort.</p><div class="go"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13L13 3M5 3h8v8"/></svg></div></div>
-<div class="k"><i>02</i><em>Strategy · GTM</em><h4>Freight Procurement Marketplace — Roadmap &amp; GTM</h4><p>End-to-end product roadmap and go-to-market strategy. Target segments, pricing model, and phased launch sequencing for a B2B logistics platform.</p><div class="go"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13L13 3M5 3h8v8"/></svg></div></div>
-<div class="k"><i>03</i><em>Monetisation Strategy</em><h4>Meesho — Monetisation Framework</h4><p>Analysed Meesho's reseller marketplace and designed a monetisation model balancing supplier economics, seller incentives, and platform take-rate.</p><div class="go"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13L13 3M5 3h8v8"/></svg></div></div>
-<div class="k"><i>04</i><em>PRD · User Research</em><h4>CloudEagle.ai — PRD &amp; User Journey</h4><p>Full PRD and user journey for a SaaS spend management product. Personas, jobs-to-be-done, and feature specs for the core onboarding flow.</p><div class="go"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13L13 3M5 3h8v8"/></svg></div></div>
+<a class="k" href="https://shivam--gupta.notion.site/Mudrex-Teardown-TPF-Sept-22-Top-5-a4a2e5f99d7d49389d928f0733b37efe?pvs=25" target="_blank" rel="noopener noreferrer"><i>01</i><em>Product Teardown · Top 5</em><h4>Mudrex — Crypto Investing Teardown</h4><p>Deep teardown of UX, monetization, and growth loops. Ranked Top 5 in The Product Folks September '22 cohort.</p><div class="go"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13L13 3M5 3h8v8"/></svg></div></a>
+<a class="k" href="https://shivam--gupta.notion.site/Roadmap-GTM-for-Freight-Procurement-Marketplace-0c24ea2efd76494099ea5010e152bfef?pvs=2" target="_blank" rel="noopener noreferrer"><i>02</i><em>Strategy · GTM</em><h4>Freight Procurement Marketplace — Roadmap &amp; GTM</h4><p>End-to-end product roadmap and go-to-market strategy. Target segments, pricing model, and phased launch sequencing for a B2B logistics platform.</p><div class="go"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13L13 3M5 3h8v8"/></svg></div></a>
+<a class="k" href="https://shivam--gupta.notion.site/Monetisation-for-Meesho-59ae38a40c0a40029bfd2e8d73d3f6be?pvs=25" target="_blank" rel="noopener noreferrer"><i>03</i><em>Monetisation Strategy</em><h4>Meesho — Monetisation Framework</h4><p>Analysed Meesho's reseller marketplace and designed a monetisation model balancing supplier economics, seller incentives, and platform take-rate.</p><div class="go"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13L13 3M5 3h8v8"/></svg></div></a>
+<a class="k" href="https://shivam--gupta.notion.site/PRD-and-User-Journey-for-CloudEagle-ai-205c0f91c0b5803b8e07d47add62d3e0?pvs=25" target="_blank" rel="noopener noreferrer"><i>04</i><em>PRD · User Research</em><h4>CloudEagle.ai — PRD &amp; User Journey</h4><p>Full PRD and user journey for a SaaS spend management product. Personas, jobs-to-be-done, and feature specs for the core onboarding flow.</p><div class="go"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13L13 3M5 3h8v8"/></svg></div></a>
 </div></div></section>
 
 <section class="s"><div class="c"><div class="ey">05 — Recognition</div><h2>Awards.</h2>
@@ -250,7 +299,7 @@ header.c nav{
 <section class="s" id="contact"><div class="c ct"><div><h2>Let's build<br>something <span>real.</span></h2><p>Open to PM roles at global product companies — consumer, B2B, AI-native. Based in Dubai. From India. If you're building something ambitious, let's connect.</p></div>
 <div><a class="l" href="mailto:gupta.shivam.2552@gmail.com">Email <span>gupta.shivam.2552@gmail.com</span></a><a class="l" href="https://www.linkedin.com/in/guptashivam2552/" target="_blank" rel="noopener">LinkedIn <span>linkedin.com/in/guptashivam2552</span></a></div></div></section>
 </main>
-<footer class="c"><span>© 2026 Shivam Gupta · Dubai, UAE</span><span>Open to opportunities</span></footer>
+<footer class="c"><span>© 2026 Shivam Gupta · Dubai, UAE</span><a class="portfolio-back" href="/">Back to Portfolio</a><span>Open to opportunities</span></footer>
 
 <script>
 (function(){
@@ -287,6 +336,22 @@ document.getElementById('ns').innerHTML=n;
 
 var u='<span>Product Manager · Dubai, UAE · India</span><em>◆</em>',t='';for(i=0;i<12;i++)t+=u;document.getElementById('tk').innerHTML=t;
 })();
+</script>
+<dialog class="modal" id="case-dialog" aria-labelledby="modal-title"><header><div><div class="meta" id="modal-meta"></div><h2 id="modal-title"></h2></div><button class="close" aria-label="Close project details">×</button></header><div class="outcome" id="modal-outcome"></div><h3>The problem</h3><p id="modal-problem"></p><h3>My approach</h3><p id="modal-approach"></p><h3>What changed</h3><p id="modal-impact"></p><p class="fine">Project visuals are illustrative summaries of professional work, not screenshots of internal systems.</p></dialog>
+<script>const cases={
+ai:{meta:"Deloitte · AI product",title:"Making factory intelligence conversational",outcome:"95% GenAI chatbot accuracy",label:"AI quality",short:"Making industrial data conversational.",desc:"A knowledge graph–grounded GenAI assistant for manufacturing users.",problem:"Plant managers needed a more effective way to get answers from complex manufacturing information.",approach:"Led product discovery and shipped a GenAI chatbot integrating LLM responses with knowledge graph context on the IOps platform.",impact:"Reported chatbot accuracy reached 95%. The initiative received a Deloitte Applause Award in April 2024."},
+home:{meta:"Almosafer · Consumer product",title:"Turning the homepage into a better starting point",outcome:"65% to 85% engagement (+20 percentage points)",label:"Discovery and engagement",short:"Helping users discover travel products.",desc:"A homepage experience serving around 12 million annual users.",problem:"The homepage needed to better connect users with travel offerings and improve engagement.",approach:"Owned homepage product requirements and delivery, tracking product-page entrances and card interactions while aligning stakeholder priorities.",impact:"Reported homepage engagement improved from 65% to 85%."},
+connect:{meta:"Deloitte · Platform product",title:"Making third-party integrations repeatable",outcome:"80% reduction in third-party data onboarding effort",label:"Integration efficiency",short:"Reducing complexity in external data onboarding.",desc:"A one-stop API-first integration approach for an enterprise SaaS platform.",problem:"Onboarding third-party operational data to Intelligent Operations required substantial integration effort.",approach:"Owned product requirements for Connect, a one-stop external data onboarding solution using an API-first framework.",impact:"Reported third-party data onboarding effort reduced by 80%."},
+email:{meta:"Almosafer · MarTech platform",title:"Scaling customer communication infrastructure",outcome:"Approximately 20 million annual emails",label:"Platform scale",short:"Modernising customer communications.",desc:"A scaled email engine across travel services.",problem:"Ad hoc email sends and existing tool limitations made richer transactional communications difficult.",approach:"Led email infrastructure evolution and template migration, including an invoice email with attachment and cross-sell.",impact:"The platform scaled to approximately 20 million annual emails and migrated 60+ templates."}
+};
+
+const dialog=document.getElementById("case-dialog");let priorFocus;
+function openCase(id){const c=cases[id];priorFocus=document.activeElement;for(const k of ["meta","title","outcome","problem","approach","impact"])document.getElementById("modal-"+k).textContent=c[k];dialog.showModal();document.body.classList.add("no-scroll")}
+document.querySelectorAll("[data-case]").forEach(b=>b.addEventListener("click",()=>openCase(b.dataset.case)));
+dialog.querySelector(".close").addEventListener("click",()=>dialog.close());
+dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});
+dialog.addEventListener("close",()=>{document.body.classList.remove("no-scroll");priorFocus?.focus()});
+const filters=document.querySelectorAll("[data-filter]");filters.forEach(b=>b.addEventListener("click",()=>{filters.forEach(f=>{f.classList.toggle("active",f===b);f.setAttribute("aria-pressed",String(f===b))});document.querySelectorAll(".project-card").forEach(card=>card.hidden=b.dataset.filter!=="all"&&!card.dataset.category.split(" ").includes(b.dataset.filter))}));
 </script>
 </body>
 </html>
